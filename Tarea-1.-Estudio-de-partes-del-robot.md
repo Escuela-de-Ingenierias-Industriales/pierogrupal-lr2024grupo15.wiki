@@ -1,0 +1,8 @@
+El robot Piero cuenta con varios sensores como son:
+2 sensores de distancia a través de ultrasonidos: Estos tienen cuatro pines uno que le da la tensión y un pin de tierra, un pin de rango, donde sale la distancia y otro donde sale la onda que indica un objeto cercano, este funciona mediante la emisión y recepción de ondas de sonido de alta frecuencia, fuera del rango audible para los humanos (generalmente superiores a 20 kHz). Estos se encuentran sobre la rueda loca, de forma diagonal.
+Sensor de distancia óptico que trabaja con infrarrojos, este cuenta con un pin de alimentación, un pin de tierra y un pin de salida, este funciona mediante la emisión y recepción de un haz de luz infrarroja. Se sitúa el lado derecho del robot
+Un interruptor con pin de alimentación y tierra que alimenta a todo el robot, junto a un voltímetro que nos ayuda a controlar la batería, mostrando la batería mediante una pantalla led de siete segmentos, ambos se encuentran en la diagonal con los sensores de ultrasonidos
+Una placa compatible con Arduino con microcontrolador la cual conecta todos los periféricos conectándolos todos entre sí y con la alimentación, junto a él se encuentran tres leds, se encuentra dentro del robot.
+Driver de potencia que es utilizado para controlar y suministrar la corriente y el voltaje necesarios a cargas de alta potencia, este esta posicionado abajo y conectado a la placa, este a su vez esta conectado con la fuente de alimentación.
+Porta baterías con 3 baterías y una placa donde se conectan las baterías con los motores de las dos ruedas y con el driver de potencia.
+2 motores los cuales alimentan a cada una de las ruedas, recibiendo alimentación de las baterías.
